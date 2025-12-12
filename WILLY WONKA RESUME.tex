@@ -1,0 +1,267 @@
+% !TeX spellcheck = en_GB
+% !TeX program = pdflatex
+%
+% LetzCV-sleek 1.0 LaTeX template
+% Original Author: Andreï V. Kostyrka, University of Luxembourg
+% 
+% Redesigned by: Gabrielle Hagelstein
+%
+% This template fills the gap in the available variety of templates
+% by proposing something that is not a custom class, not using any
+% hard-coded settings deeply hidden in style files, and provides
+% a handful of custom command definitions that are as transparent as it gets.
+% Developed at the University of Luxembourg.
+%
+% *NOTHING IS HARCODED, and never should be.*
+%
+% Target audience: applicants in the IT industry, or business in general
+%
+% The main strength of this template is, it explicitly showcases how
+% to break the flow of text to achieve the most flexible right alignment
+% of dates for multiple configurations.
+
+\documentclass[11pt, a4paper]{article} 
+
+\usepackage[T1]{fontenc}     % We are using pdfLaTeX,
+\usepackage[utf8]{inputenc}  % hence this preparation
+\usepackage[british]{babel}  
+\usepackage[left = 0mm, right = 0mm, top = 0mm, bottom = 0mm]{geometry}
+\usepackage[stretch = 25, shrink = 25]{microtype}  
+\usepackage{graphicx}        % To insert pictures
+\usepackage{xcolor}          % To add colour to the document
+\usepackage{marvosym}        % Provides icons for the contact details
+\usepackage{indentfirst}
+\usepackage{enumitem}        % To redefine spacing in lists
+\usepackage{lipsum}         % For spacing between words
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 1pt, itemsep = 1pt, leftmargin = 5mm}
+
+% font changed to more narrow font
+\usepackage{sourcesanspro}
+
+%previous font
+%\setmonofont{Iosevka}
+%\usepackage{FiraSans}        % Change this to use any font, but keep it simple 
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{cvblue}{HTML}{304263} % exists for the option to add an image where the name currently is
+
+%%%%%%% USER COMMAND DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+% These are the real workhorses of this template
+\newcommand{\dates}[1]{\hfill\mbox{\textbf{#1}}} % Bold stuff that doesn’t got broken into lines
+\newcommand{\is}{\par\vskip.4ex plus .4ex} % Item spacing
+\newcommand{\smaller}[1]{{\small$\diamond$\ #1}} % smaller diamond headers
+\newcommand{\smallest}[1]{{\small$\triangleright$\ #1}} %bullet points w/triangles
+%\newcommand{\indenting}[1]{{\hspace{2ex}\small$\ $\ #1}}
+\newcommand{\headleft}[1]{\vspace*{4ex}\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}} % left column header
+\newcommand{\headright}[1]{\vspace*{2ex}\textsc{\Large\color{black}#1}\par%
+     \vspace*{-2ex}{\color{black}\hrulefill}\par} %right column header
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[colorlinks = true, urlcolor = red, linkcolor = red]{hyperref} % text colors
+
+\begin{document}
+
+% Style definitions -- killing the unnecessary space and adding the skips explicitly
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0pt}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column -- outer definition
+%  Left column -- top dark rectangle
+\colorbox{white}{\begin{minipage}[t][5mm][t]{\textwidth}\null\hfill\null\end{minipage}}
+
+\vspace{-2.5ex} % Eliminates the small gap
+\colorbox{gray!10}{\color{black}  %% Left column color
+\kern0.07\textwidth\relax% Left margin (of entire page) provided explicitly
+\begin{minipage}[t][293mm][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex} % Vertical spacing of left column
+
+\begin{center}
+\vspace{5ex}
+ \Large \textbf{\textsc{Willy Wonka}} \normalsize    
+\end{center}
+
+
+% Centering without extra vertical spacing
+%\null\hfill\includegraphics[width=0.65\textwidth]{oval-transparent.png}\hfill\null
+
+\vspace*{0.1ex} % Extra space below name 
+
+\headleft{Contact details}
+\small % To fit more content
+\MVAt\ {\small Willy.Wonka@wonkafactory.net} \\[0.4ex]
+\Telefon\ 999\,123\,4567 \\[0.5ex]
+\Letter\ 123 Wonka ln\\ {\hspace9  {Wonkaville, UK 99999\\}}
+%\normalsize
+%
+% OPTIONAL ADDITIONAL INFO
+%\headleft{Personal information}
+%Year of birth: \textbf{1861} \\[0.5ex]
+%Citizenship: \textbf{United Kingdom} \\[0.5ex]
+%Family: \textbf{Single without children} \\[0.5ex]
+%Languages: \textbf{French} (B2), \textbf{Luxembourgish} (A2), \textbf{German} (A1), \textbf{English} (native)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% SKILLS -- spaced out and sectioned by type of skill for readability
+\headleft{Skills}
+\begin{itemize}
+\item Candy making
+\item Candy Consumption
+\item Oompa Loompa management
+\item Creativity
+\item Unicycling
+\item Song creation
+
+\hspace{3ex}\item Gobstopper Gobbing
+\item Taffy Pulling
+\item Bubble Making
+\item Nougat perfection
+\item Teleportation
+\item Full Meal Candies
+
+\hspace{3ex}\item Floutist
+\item Sailing
+\item Babysitting
+\item Angry Child Management
+
+\hspace{3ex}\item Leadership
+\item Teamwork
+\item Cooperation
+\item Design
+\item Cost Analysis
+
+\hspace{3ex}
+\item{Candy Creation lifecycle}\\
+\hspace{.3ex}\smaller{Design}\\
+\hspace{.3ex}\smaller{Creation}\\
+\hspace{.3ex}\smaller{Consumption}
+\end{itemize} 
+
+\headleft{Education}
+\hspace7 {\textit{Taffy University}\\}
+\hspace7 {B.S. in Candy Science}
+
+\headleft{Awards and Recognition}
+\begin{itemize}\item Chocolate Award (2025)\end{itemize}
+\hspace7 {Excellence in tempering}
+
+\hspace7{  }
+\begin{itemize}\item Taffy Award (2024)\end{itemize}
+\hspace7 {World's stretchiest taffy}
+
+\headleft{About Resume}
+\hspace7 {This resume was coded in OverLeaf\\}
+\hspace7 { using Latex. See the code here:\\}
+\Mundus\ \href{https://github.com/Gabihagel-design/resume-template.git}{\underline{github.com/Gabihagel-design}} \\[0.1ex]
+
+\end{minipage}%
+\kern0.06\textwidth\relax%% Right margin provided explicitly to stretch the colourbox
+}
+\end{minipage} % End left column
+%
+\hskip1.0em% Left margin for the right column
+\begin{minipage}[t]{0.60\textwidth} % right margin for right column
+\setlength{\parskip}{0.8ex}% Adds spaces between paragraphs; use \\ to add new lines without this space. Shrink this amount to fit more data vertically
+
+\vspace{1.5ex}%%%%%%%% top margin of right column
+
+\headright{Summary}
+World-class candy connoisseur and entrepreneur with an eye (and taste) for candy of all varieties. Lifetime expertise in every variety of candy imaginable and a business sense predicting market trends before they occur. History of charitability and ethical treatment and boarding of Oompa Loompa peoples. 
+
+
+\headright{Professional Experience}
+\textsc{CEO } at \textit{Wonka Enterprises }\dates{1971 - Present}
+
+\smaller{\underline{Candy}:}\par
+
+\hspace{2ex}\smallest{Created everlasting gobstoppers, revered by the world as groundbreaking candy}
+
+\hspace{3.5ex}\small{6 million units sold to date.}
+
+\hspace{2ex}\smallest{Designed a candy that makes people walk upside down. Abandoned in conceptual}
+
+\hspace{3.5ex}\small{stage of development due to ethical concerns and questions about the practicality}
+
+\hspace{3.5ex}\small{of such a thing.}
+
+\hspace{2ex}\smallest{Personal candy tasting...... for science.} 
+
+\smaller{\underline{Research}:}\par
+
+\hspace{2ex}\smallest{Comprehensive research and analysis of candy consumption trends by age group} 
+
+\hspace{3.5ex}\small{ and locality.}
+
+\hspace{2ex}\smallest{Conducted taste testing focus groups.} 
+
+\hspace{2ex}\smallest{Correlative findings associating excessive candy consumption with happiness}
+
+\hspace{3.5ex}\small{ explored; found statistically significant link.} 
+
+\hspace{2ex}\smallest{Discovered a way to teleport a candy bar through a machine and into a tv  with} 
+
+\hspace{3.5ex}\small{ development still in progress to re-enlarge products.}\\
+
+\textsc{CEO } at \textit{Wonka Enterprises }\dates{ September 1930--June 1968} \par
+
+%%%%%%%%OOMPA LOOMPA MANAGEMENT%%%%%%%%%%
+\smaller{\underline{Oompa Loompa Management}:}\par
+
+\hspace{2ex}\smallest{Decades of experience in learning the Oompa Loompa's native language to then}
+
+\hspace{3.5ex}\small{teach them to read, write, and sing in English.}
+
+\hspace{2ex}\smallest{Room and board provided to employees including regular trips home to Oompaville}
+%full stack development of user dashboard???
+
+\hspace{3.5ex}\small{to encourage healthy work/life balance }
+
+\hspace{2ex}\smallest{Company-wide paid sabbatical (3 years) due to spying and privacy concerns from } 
+
+\hspace{3.5ex}\small{ rival company.}
+
+%%%%%%%%BUSINESS%%%%%%%%%%
+\smaller{\underline{Business}:}\par
+
+\hspace{2ex}\smallest{Created numerous predictive reports to share with our team of analysts to }
+
+\hspace{3.5ex}\small{ decipher the candy needs of the public.}
+
+\hspace{2ex}\smallest{Interacted with the public in disguise to discover thoughts and ideas about }
+
+\hspace{3.5ex}\small{candy among customers}
+
+\hspace{2ex}\smallest{Detailed financial analysis concluding Wonka ent. is always in the green.}
+
+%%%%%%%%CANDY AGAIN%%%%%%%%%%
+\smaller{\underline{Candy (again)}:}
+
+\hspace{2ex}\smallest{Expertise in the art of taffy pulling, garnering world-wide recognition as top puller}
+
+\hspace{3.5ex}\small{in the world.}
+
+\hspace{2ex}\smallest{Fizzy lifting drinks, a pure anomaly of physics, was discovered accidentally then }
+
+\hspace{3.5ex}\small{capitalized upon appropriately. Marketing underway with release projected in 2059.}
+
+\hspace{2ex}\smallest{Eating some more candy................ for science.}\par
+
+%%%%%%%%CORPORATE ETHICS%%%%%%%%%%
+\smaller{\underline{Corporate ethics}:}
+
+\hspace{2ex}\smallest{Company-wide policies personally crafted to ensure no Oompa loompa ever }
+
+\hspace{3.5ex}\small{find themselves without. Personalized employment packages ensure the Loompas}
+
+\hspace{3.5ex}\small{and their families are healthy and thriving.}\par
+
+
+\end{minipage}
+
+\end{document}
